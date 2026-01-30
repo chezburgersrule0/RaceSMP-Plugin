@@ -1,0 +1,25 @@
+# Race SMP Configuration
+# Available gem slots per race
+race-slots:
+  Atherial: 1
+  Mycari: 2
+  Dragonkin: 1
+  Peregrine Falcon: 2
+  Cyborg: 2
+  Merfolk: 3
+  Hourfract: 2
+  Tempotist: 2
+  Mole: 2
+  Blood Witch: 1
+
+# Gem selection enabled
+selection-enabled: false
+
+# Messages
+messages:
+  race-selected: "&aYou have selected the {race} race!"
+  race-already-selected: "&cYou have already selected a race!"
+  no-race-selected: "&cYou haven't selected a race yet!"
+  skill-unlocked: "&aSkill unlocked: {skill}!"
+  insufficient-items: "&cYou don't have the required items!"
+  selection-not-started: "&cThe gem selection ceremony hasn't started yet!"

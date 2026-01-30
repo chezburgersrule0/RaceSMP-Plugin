@@ -1,0 +1,27 @@
+name: RaceSMP
+version: 1.0.0
+main: com.racesmp.RaceSMPPlugin
+api-version: 1.20
+author: YourName
+description: Race SMP Plugin with custom races, abilities, and skill trees
+
+commands:
+  race:
+    description: Open race selection GUI or view race info
+    usage: /race [info|select]
+  skills:
+    description: Open skill tree GUI
+    usage: /skills
+  startevent:
+    description: Start the gem selection ceremony (Admin only)
+    usage: /startevent
+    permission: racesmp.admin
+  racereload:
+    description: Reload plugin configuration
+    usage: /racereload
+    permission: racesmp.admin
+
+permissions:
+  racesmp.admin:
+    description: Admin permissions for Race SMP
+    default: op
